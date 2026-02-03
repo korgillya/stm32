@@ -1,0 +1,24 @@
+# Скомпільовані файли та результати збірки
+Debug/
+Release/
+bin/
+obj/
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+
+# Тимчасові файли STM32CubeIDE
+.settings/
+.launch/
+*.launch
+.metadata/
+
+# Файли конфігурації, які можуть містити локальні шляхи
+.project
+.cproject
+
+# Локальні файли операційної системи
+.DS_Store
+Thumbs.db
